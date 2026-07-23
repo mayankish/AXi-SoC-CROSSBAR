@@ -1,4 +1,4 @@
-# soc_crossbar
+# SoC Crossbar (interconnect)
 
 A 2-master, 4-slave AXI4-Lite interconnect: fixed-priority arbitration
 on independent write and read channels, address-range decoding to route
