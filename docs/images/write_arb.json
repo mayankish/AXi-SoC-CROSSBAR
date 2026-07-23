@@ -1,0 +1,2179 @@
+{
+  "creator": "Yosys 0.67 (git sha1 2d1509d1b, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+  "modules": {
+    "soc_crossbar": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "soc_crossbar/rtl/soc_crossbar.v:43.1-388.10"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst_n": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "m0_awaddr": {
+          "direction": "input",
+          "bits": [ 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 ]
+        },
+        "m0_awvalid": {
+          "direction": "input",
+          "bits": [ 20 ]
+        },
+        "m0_awready": {
+          "direction": "output",
+          "bits": [ 21 ]
+        },
+        "m0_wvalid": {
+          "direction": "input",
+          "bits": [ 22 ]
+        },
+        "m0_wready": {
+          "direction": "output",
+          "bits": [ 23 ]
+        },
+        "m0_bresp": {
+          "direction": "output",
+          "bits": [ 24, 25 ]
+        },
+        "m0_bvalid": {
+          "direction": "output",
+          "bits": [ 26 ]
+        },
+        "m0_bready": {
+          "direction": "input",
+          "bits": [ 27 ]
+        },
+        "m1_awaddr": {
+          "direction": "input",
+          "bits": [ 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43 ]
+        },
+        "m1_awvalid": {
+          "direction": "input",
+          "bits": [ 44 ]
+        },
+        "m1_awready": {
+          "direction": "output",
+          "bits": [ 45 ]
+        },
+        "m1_wvalid": {
+          "direction": "input",
+          "bits": [ 46 ]
+        },
+        "m1_wready": {
+          "direction": "output",
+          "bits": [ 47 ]
+        },
+        "m1_bresp": {
+          "direction": "output",
+          "bits": [ 24, 25 ]
+        },
+        "m1_bvalid": {
+          "direction": "output",
+          "bits": [ 48 ]
+        },
+        "m1_bready": {
+          "direction": "input",
+          "bits": [ 49 ]
+        },
+        "s0_awaddr": {
+          "direction": "output",
+          "bits": [ 50, 51, 52, 53, 54, 55, 56, 57 ]
+        },
+        "s0_awvalid": {
+          "direction": "output",
+          "bits": [ 58 ]
+        },
+        "s0_wdata": {
+          "direction": "output",
+          "bits": [ 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 ]
+        },
+        "s0_wstrb": {
+          "direction": "output",
+          "bits": [ 91, 92, 93, 94 ]
+        },
+        "s0_wvalid": {
+          "direction": "output",
+          "bits": [ 95 ]
+        },
+        "s0_bvalid": {
+          "direction": "input",
+          "bits": [ 96 ]
+        },
+        "s0_bready": {
+          "direction": "output",
+          "bits": [ 97 ]
+        },
+        "s1_awaddr": {
+          "direction": "output",
+          "bits": [ 98, 99, 100, 101, 102, 103, 104, 105 ]
+        },
+        "s1_awvalid": {
+          "direction": "output",
+          "bits": [ 106 ]
+        },
+        "s1_wdata": {
+          "direction": "output",
+          "bits": [ 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 ]
+        },
+        "s1_wstrb": {
+          "direction": "output",
+          "bits": [ 91, 92, 93, 94 ]
+        },
+        "s1_wvalid": {
+          "direction": "output",
+          "bits": [ 107 ]
+        },
+        "s1_bvalid": {
+          "direction": "input",
+          "bits": [ 108 ]
+        },
+        "s1_bready": {
+          "direction": "output",
+          "bits": [ 109 ]
+        },
+        "s2_awaddr": {
+          "direction": "output",
+          "bits": [ 110, 111, 112, 113, 114, 115, 116, 117 ]
+        },
+        "s2_awvalid": {
+          "direction": "output",
+          "bits": [ 118 ]
+        },
+        "s2_wdata": {
+          "direction": "output",
+          "bits": [ 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 ]
+        },
+        "s2_wstrb": {
+          "direction": "output",
+          "bits": [ 91, 92, 93, 94 ]
+        },
+        "s2_wvalid": {
+          "direction": "output",
+          "bits": [ 119 ]
+        },
+        "s2_bvalid": {
+          "direction": "input",
+          "bits": [ 120 ]
+        },
+        "s2_bready": {
+          "direction": "output",
+          "bits": [ 121 ]
+        },
+        "s3_awaddr": {
+          "direction": "output",
+          "bits": [ 122, 123, 124, 125, 126, 127, 128, 129 ]
+        },
+        "s3_awvalid": {
+          "direction": "output",
+          "bits": [ 130 ]
+        },
+        "s3_wdata": {
+          "direction": "output",
+          "bits": [ 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 ]
+        },
+        "s3_wstrb": {
+          "direction": "output",
+          "bits": [ 91, 92, 93, 94 ]
+        },
+        "s3_wvalid": {
+          "direction": "output",
+          "bits": [ 131 ]
+        },
+        "s3_bvalid": {
+          "direction": "input",
+          "bits": [ 132 ]
+        },
+        "s3_bready": {
+          "direction": "output",
+          "bits": [ 133 ]
+        }
+      },
+      "cells": {
+        "$eq$soc_crossbar/rtl/soc_crossbar.v:299$79": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:299.31-299.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 134, 135 ],
+            "B": [ "1", "1" ],
+            "Y": [ 136 ]
+          }
+        },
+        "$eq$soc_crossbar/rtl/soc_crossbar.v:301$82": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:301.24-301.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 134, 135 ],
+            "Y": [ 137 ]
+          }
+        },
+        "$eq$soc_crossbar/rtl/soc_crossbar.v:302$83": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:302.24-302.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 134, 135 ],
+            "B": [ "1", "0" ],
+            "Y": [ 138 ]
+          }
+        },
+        "$eq$soc_crossbar/rtl/soc_crossbar.v:303$84": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:303.24-303.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 134, 135 ],
+            "B": [ "0", "1" ],
+            "Y": [ 139 ]
+          }
+        },
+        "$eq$soc_crossbar/rtl/soc_crossbar.v:304$85": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:304.24-304.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 134, 135 ],
+            "B": [ "1", "1" ],
+            "Y": [ 140 ]
+          }
+        },
+        "$gt$soc_crossbar/rtl/soc_crossbar.v:208$21": {
+          "hide_name": 1,
+          "type": "$gt",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:208.33-208.56"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16, 17, 18, 19 ],
+            "B": [ "1", "1", "0", "0" ],
+            "Y": [ 141 ]
+          }
+        },
+        "$gt$soc_crossbar/rtl/soc_crossbar.v:213$22": {
+          "hide_name": 1,
+          "type": "$gt",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:213.33-213.56"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40, 41, 42, 43 ],
+            "B": [ "1", "1", "0", "0" ],
+            "Y": [ 142 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:185$9": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:185.19-185.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ 22 ],
+            "Y": [ 143 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:186$10": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:186.19-186.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 44 ],
+            "B": [ 46 ],
+            "Y": [ 144 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:192$17": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:192.20-194.65"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 145 ],
+            "B": [ 146 ],
+            "Y": [ 147 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:193$12": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:193.24-193.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 148 ],
+            "B": [ 26 ],
+            "Y": [ 149 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:193$13": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:193.24-193.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 149 ],
+            "B": [ 27 ],
+            "Y": [ 150 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:194$14": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:194.25-194.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 151 ],
+            "B": [ 48 ],
+            "Y": [ 152 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:194$15": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:194.25-194.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 152 ],
+            "B": [ 49 ],
+            "Y": [ 153 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:270$36": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:270.22-270.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 145 ],
+            "B": [ 154 ],
+            "Y": [ 155 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:271$37": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:271.22-271.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 145 ],
+            "B": [ 151 ],
+            "Y": [ 156 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:272$39": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:272.22-272.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 145 ],
+            "B": [ 157 ],
+            "Y": [ 158 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:299$80": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:299.20-299.48"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 158 ],
+            "B": [ 136 ],
+            "Y": [ 159 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:299$81": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:299.20-299.61"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 159 ],
+            "B": [ 160 ],
+            "Y": [ 133 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:327$120": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:327.20-327.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 155 ],
+            "B": [ 161 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:329$121": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:329.20-329.49"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 156 ],
+            "B": [ 161 ],
+            "Y": [ 48 ]
+          }
+        },
+        "$logic_not$soc_crossbar/rtl/soc_crossbar.v:193$11": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:193.24-193.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 151 ],
+            "Y": [ 148 ]
+          }
+        },
+        "$logic_not$soc_crossbar/rtl/soc_crossbar.v:270$35": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:270.33-270.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 151 ],
+            "Y": [ 154 ]
+          }
+        },
+        "$logic_not$soc_crossbar/rtl/soc_crossbar.v:272$38": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:272.33-272.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 162 ],
+            "Y": [ 157 ]
+          }
+        },
+        "$logic_or$soc_crossbar/rtl/soc_crossbar.v:193$16": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:193.23-194.63"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 150 ],
+            "B": [ 153 ],
+            "Y": [ 146 ]
+          }
+        },
+        "$procdff$322": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:196.1-219.4"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 163 ],
+            "Q": [ 145 ]
+          }
+        },
+        "$procdff$327": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:196.1-219.4"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 164 ],
+            "Q": [ 151 ]
+          }
+        },
+        "$procdff$332": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "00",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:196.1-219.4"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 165, 166 ],
+            "Q": [ 134, 135 ]
+          }
+        },
+        "$procdff$337": {
+          "hide_name": 1,
+          "type": "$adff",
+          "parameters": {
+            "ARST_POLARITY": "00000000000000000000000000000000",
+            "ARST_VALUE": "0",
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:196.1-219.4"
+          },
+          "port_directions": {
+            "ARST": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "ARST": [ 3 ],
+            "CLK": [ 2 ],
+            "D": [ 167 ],
+            "Q": [ 162 ]
+          }
+        },
+        "$procmux$220": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000011",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:169.39-169.39|soc_crossbar/rtl/soc_crossbar.v:167.9-173.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1", "1" ],
+            "B": [ "0", "1", "1", "0", "0", "0" ],
+            "S": [ 168, 169, 170 ],
+            "Y": [ 171, 172 ]
+          }
+        },
+        "$procmux$221_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:169.39-169.39|soc_crossbar/rtl/soc_crossbar.v:167.9-173.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40, 41, 42, 43 ],
+            "B": [ "0", "1", "0", "0" ],
+            "Y": [ 168 ]
+          }
+        },
+        "$procmux$222_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:168.39-168.39|soc_crossbar/rtl/soc_crossbar.v:167.9-173.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40, 41, 42, 43 ],
+            "B": [ "1", "0", "0", "0" ],
+            "Y": [ 169 ]
+          }
+        },
+        "$procmux$223_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:167.27-167.27|soc_crossbar/rtl/soc_crossbar.v:167.9-173.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 40, 41, 42, 43 ],
+            "Y": [ 170 ]
+          }
+        },
+        "$procmux$226": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000011",
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:169.39-169.39|soc_crossbar/rtl/soc_crossbar.v:167.9-173.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1", "1" ],
+            "B": [ "0", "1", "1", "0", "0", "0" ],
+            "S": [ 173, 174, 175 ],
+            "Y": [ 176, 177 ]
+          }
+        },
+        "$procmux$227_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:169.39-169.39|soc_crossbar/rtl/soc_crossbar.v:167.9-173.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16, 17, 18, 19 ],
+            "B": [ "0", "1", "0", "0" ],
+            "Y": [ 173 ]
+          }
+        },
+        "$procmux$228_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:168.39-168.39|soc_crossbar/rtl/soc_crossbar.v:167.9-173.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16, 17, 18, 19 ],
+            "B": [ "1", "0", "0", "0" ],
+            "Y": [ 174 ]
+          }
+        },
+        "$procmux$229_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:167.27-167.27|soc_crossbar/rtl/soc_crossbar.v:167.9-173.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16, 17, 18, 19 ],
+            "Y": [ 175 ]
+          }
+        },
+        "$procmux$265": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:209.26-209.36|soc_crossbar/rtl/soc_crossbar.v:209.22-214.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 162 ],
+            "B": [ 142 ],
+            "S": [ 144 ],
+            "Y": [ 178 ]
+          }
+        },
+        "$procmux$268": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:204.17-204.27|soc_crossbar/rtl/soc_crossbar.v:204.13-214.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 178 ],
+            "B": [ 141 ],
+            "S": [ 143 ],
+            "Y": [ 179 ]
+          }
+        },
+        "$procmux$270": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:203.13-203.21|soc_crossbar/rtl/soc_crossbar.v:203.9-217.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 179 ],
+            "B": [ 162 ],
+            "S": [ 145 ],
+            "Y": [ 167 ]
+          }
+        },
+        "$procmux$273": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:209.26-209.36|soc_crossbar/rtl/soc_crossbar.v:209.22-214.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 134, 135 ],
+            "B": [ 171, 172 ],
+            "S": [ 144 ],
+            "Y": [ 180, 181 ]
+          }
+        },
+        "$procmux$276": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:204.17-204.27|soc_crossbar/rtl/soc_crossbar.v:204.13-214.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 180, 181 ],
+            "B": [ 176, 177 ],
+            "S": [ 143 ],
+            "Y": [ 182, 183 ]
+          }
+        },
+        "$procmux$278": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000010"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:203.13-203.21|soc_crossbar/rtl/soc_crossbar.v:203.9-217.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 182, 183 ],
+            "B": [ 134, 135 ],
+            "S": [ 145 ],
+            "Y": [ 165, 166 ]
+          }
+        },
+        "$procmux$281": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:209.26-209.36|soc_crossbar/rtl/soc_crossbar.v:209.22-214.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 151 ],
+            "B": [ "1" ],
+            "S": [ 144 ],
+            "Y": [ 184 ]
+          }
+        },
+        "$procmux$284": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:204.17-204.27|soc_crossbar/rtl/soc_crossbar.v:204.13-214.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 184 ],
+            "B": [ "0" ],
+            "S": [ 143 ],
+            "Y": [ 185 ]
+          }
+        },
+        "$procmux$286": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:203.13-203.21|soc_crossbar/rtl/soc_crossbar.v:203.9-217.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 185 ],
+            "B": [ 151 ],
+            "S": [ 145 ],
+            "Y": [ 164 ]
+          }
+        },
+        "$procmux$288": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:215.22-215.33|soc_crossbar/rtl/soc_crossbar.v:215.18-217.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 145 ],
+            "B": [ "0" ],
+            "S": [ 147 ],
+            "Y": [ 186 ]
+          }
+        },
+        "$procmux$291": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:209.26-209.36|soc_crossbar/rtl/soc_crossbar.v:209.22-214.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 145 ],
+            "B": [ "1" ],
+            "S": [ 144 ],
+            "Y": [ 187 ]
+          }
+        },
+        "$procmux$294": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:204.17-204.27|soc_crossbar/rtl/soc_crossbar.v:204.13-214.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 187 ],
+            "B": [ "1" ],
+            "S": [ 143 ],
+            "Y": [ 188 ]
+          }
+        },
+        "$procmux$296": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "soc_crossbar/rtl/soc_crossbar.v:203.13-203.21|soc_crossbar/rtl/soc_crossbar.v:203.9-217.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 188 ],
+            "B": [ 186 ],
+            "S": [ 145 ],
+            "Y": [ 163 ]
+          }
+        },
+        "$ternary$soc_crossbar/rtl/soc_crossbar.v:279$45": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:279.25-279.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27 ],
+            "B": [ 49 ],
+            "S": [ 156 ],
+            "Y": [ 160 ]
+          }
+        },
+        "$ternary$soc_crossbar/rtl/soc_crossbar.v:313$95": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:313.21-318.26"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 189 ],
+            "B": [ 145 ],
+            "S": [ 162 ],
+            "Y": [ 161 ]
+          }
+        },
+        "$ternary$soc_crossbar/rtl/soc_crossbar.v:314$94": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:314.22-318.26"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 190 ],
+            "B": [ 96 ],
+            "S": [ 137 ],
+            "Y": [ 189 ]
+          }
+        },
+        "$ternary$soc_crossbar/rtl/soc_crossbar.v:315$93": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:315.22-318.26"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 191 ],
+            "B": [ 108 ],
+            "S": [ 138 ],
+            "Y": [ 190 ]
+          }
+        },
+        "$ternary$soc_crossbar/rtl/soc_crossbar.v:316$92": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:316.22-318.26"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 192 ],
+            "B": [ 120 ],
+            "S": [ 139 ],
+            "Y": [ 191 ]
+          }
+        },
+        "$ternary$soc_crossbar/rtl/soc_crossbar.v:317$91": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:317.22-318.26"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 132 ],
+            "S": [ 140 ],
+            "Y": [ 192 ]
+          }
+        }
+      },
+      "netnames": {
+        "$0\\wr_busy[0:0]": {
+          "hide_name": 1,
+          "bits": [ 163 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:196.1-219.4"
+          }
+        },
+        "$0\\wr_grant_m1[0:0]": {
+          "hide_name": 1,
+          "bits": [ 164 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:196.1-219.4"
+          }
+        },
+        "$0\\wr_sel[1:0]": {
+          "hide_name": 1,
+          "bits": [ 165, 166 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:196.1-219.4"
+          }
+        },
+        "$0\\wr_unmapped[0:0]": {
+          "hide_name": 1,
+          "bits": [ 167 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:196.1-219.4"
+          }
+        },
+        "$eq$soc_crossbar/rtl/soc_crossbar.v:299$79_Y": {
+          "hide_name": 1,
+          "bits": [ 136 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:299.31-299.47"
+          }
+        },
+        "$gt$soc_crossbar/rtl/soc_crossbar.v:208$21_Y": {
+          "hide_name": 1,
+          "bits": [ 141 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:208.33-208.56"
+          }
+        },
+        "$gt$soc_crossbar/rtl/soc_crossbar.v:213$22_Y": {
+          "hide_name": 1,
+          "bits": [ 142 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:213.33-213.56"
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:193$12_Y": {
+          "hide_name": 1,
+          "bits": [ 149 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:193.24-193.49"
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:193$13_Y": {
+          "hide_name": 1,
+          "bits": [ 150 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:193.24-193.62"
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:194$14_Y": {
+          "hide_name": 1,
+          "bits": [ 152 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:194.25-194.49"
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:194$15_Y": {
+          "hide_name": 1,
+          "bits": [ 153 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:194.25-194.62"
+          }
+        },
+        "$logic_and$soc_crossbar/rtl/soc_crossbar.v:299$80_Y": {
+          "hide_name": 1,
+          "bits": [ 159 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:299.20-299.48"
+          }
+        },
+        "$logic_not$soc_crossbar/rtl/soc_crossbar.v:193$11_Y": {
+          "hide_name": 1,
+          "bits": [ 148 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:193.24-193.36"
+          }
+        },
+        "$logic_not$soc_crossbar/rtl/soc_crossbar.v:270$35_Y": {
+          "hide_name": 1,
+          "bits": [ 154 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:270.33-270.45"
+          }
+        },
+        "$logic_not$soc_crossbar/rtl/soc_crossbar.v:272$38_Y": {
+          "hide_name": 1,
+          "bits": [ 157 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:272.33-272.45"
+          }
+        },
+        "$logic_or$soc_crossbar/rtl/soc_crossbar.v:193$16_Y": {
+          "hide_name": 1,
+          "bits": [ 146 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:193.23-194.63"
+          }
+        },
+        "$procmux$221_CMP": {
+          "hide_name": 1,
+          "bits": [ 168 ],
+          "attributes": {
+          }
+        },
+        "$procmux$222_CMP": {
+          "hide_name": 1,
+          "bits": [ 169 ],
+          "attributes": {
+          }
+        },
+        "$procmux$223_CMP": {
+          "hide_name": 1,
+          "bits": [ 170 ],
+          "attributes": {
+          }
+        },
+        "$procmux$227_CMP": {
+          "hide_name": 1,
+          "bits": [ 173 ],
+          "attributes": {
+          }
+        },
+        "$procmux$228_CMP": {
+          "hide_name": 1,
+          "bits": [ 174 ],
+          "attributes": {
+          }
+        },
+        "$procmux$229_CMP": {
+          "hide_name": 1,
+          "bits": [ 175 ],
+          "attributes": {
+          }
+        },
+        "$procmux$265_Y": {
+          "hide_name": 1,
+          "bits": [ 178 ],
+          "attributes": {
+          }
+        },
+        "$procmux$268_Y": {
+          "hide_name": 1,
+          "bits": [ 179 ],
+          "attributes": {
+          }
+        },
+        "$procmux$273_Y": {
+          "hide_name": 1,
+          "bits": [ 180, 181 ],
+          "attributes": {
+          }
+        },
+        "$procmux$276_Y": {
+          "hide_name": 1,
+          "bits": [ 182, 183 ],
+          "attributes": {
+          }
+        },
+        "$procmux$281_Y": {
+          "hide_name": 1,
+          "bits": [ 184 ],
+          "attributes": {
+          }
+        },
+        "$procmux$284_Y": {
+          "hide_name": 1,
+          "bits": [ 185 ],
+          "attributes": {
+          }
+        },
+        "$procmux$288_Y": {
+          "hide_name": 1,
+          "bits": [ 186 ],
+          "attributes": {
+          }
+        },
+        "$procmux$291_Y": {
+          "hide_name": 1,
+          "bits": [ 187 ],
+          "attributes": {
+          }
+        },
+        "$procmux$294_Y": {
+          "hide_name": 1,
+          "bits": [ 188 ],
+          "attributes": {
+          }
+        },
+        "$ternary$soc_crossbar/rtl/soc_crossbar.v:314$94_Y": {
+          "hide_name": 1,
+          "bits": [ 189 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:314.22-318.26"
+          }
+        },
+        "$ternary$soc_crossbar/rtl/soc_crossbar.v:315$93_Y": {
+          "hide_name": 1,
+          "bits": [ 190 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:315.22-318.26"
+          }
+        },
+        "$ternary$soc_crossbar/rtl/soc_crossbar.v:316$92_Y": {
+          "hide_name": 1,
+          "bits": [ 191 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:316.22-318.26"
+          }
+        },
+        "$ternary$soc_crossbar/rtl/soc_crossbar.v:317$91_Y": {
+          "hide_name": 1,
+          "bits": [ 192 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:317.22-318.26"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:44.25-44.28"
+          }
+        },
+        "decode_sel$func$soc_crossbar/rtl/soc_crossbar.v:188$1.$result": {
+          "hide_name": 0,
+          "bits": [ 176, 177 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:165.26-165.26"
+          }
+        },
+        "decode_sel$func$soc_crossbar/rtl/soc_crossbar.v:189$2.$result": {
+          "hide_name": 0,
+          "bits": [ 171, 172 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:165.26-165.26"
+          }
+        },
+        "gr_bready": {
+          "hide_name": 0,
+          "bits": [ 160 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:279.13-279.22"
+          }
+        },
+        "granted_m0_wr": {
+          "hide_name": 0,
+          "bits": [ 155 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:270.6-270.19"
+          }
+        },
+        "granted_m1_wr": {
+          "hide_name": 0,
+          "bits": [ 156 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:271.6-271.19"
+          }
+        },
+        "m0_awaddr": {
+          "hide_name": 0,
+          "bits": [ 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:48.25-48.34"
+          }
+        },
+        "m0_awready": {
+          "hide_name": 0,
+          "bits": [ 21 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:50.25-50.35"
+          }
+        },
+        "m0_awvalid": {
+          "hide_name": 0,
+          "bits": [ 20 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:49.25-49.35"
+          }
+        },
+        "m0_bready": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:57.25-57.34"
+          }
+        },
+        "m0_bresp": {
+          "hide_name": 0,
+          "bits": [ 24, 25 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:55.25-55.33"
+          }
+        },
+        "m0_bvalid": {
+          "hide_name": 0,
+          "bits": [ 26 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:56.25-56.34"
+          }
+        },
+        "m0_wready": {
+          "hide_name": 0,
+          "bits": [ 23 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:54.25-54.34"
+          }
+        },
+        "m0_wvalid": {
+          "hide_name": 0,
+          "bits": [ 22 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:53.25-53.34"
+          }
+        },
+        "m1_awaddr": {
+          "hide_name": 0,
+          "bits": [ 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:67.25-67.34"
+          }
+        },
+        "m1_awready": {
+          "hide_name": 0,
+          "bits": [ 45 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:69.25-69.35"
+          }
+        },
+        "m1_awvalid": {
+          "hide_name": 0,
+          "bits": [ 44 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:68.25-68.35"
+          }
+        },
+        "m1_bready": {
+          "hide_name": 0,
+          "bits": [ 49 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:76.25-76.34"
+          }
+        },
+        "m1_bresp": {
+          "hide_name": 0,
+          "bits": [ 24, 25 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:74.25-74.33"
+          }
+        },
+        "m1_bvalid": {
+          "hide_name": 0,
+          "bits": [ 48 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:75.25-75.34"
+          }
+        },
+        "m1_wready": {
+          "hide_name": 0,
+          "bits": [ 47 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:73.25-73.34"
+          }
+        },
+        "m1_wvalid": {
+          "hide_name": 0,
+          "bits": [ 46 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:72.25-72.34"
+          }
+        },
+        "muxed_bvalid": {
+          "hide_name": 0,
+          "bits": [ 161 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:313.6-313.18"
+          }
+        },
+        "rst_n": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:45.25-45.30"
+          }
+        },
+        "s0_awaddr": {
+          "hide_name": 0,
+          "bits": [ 50, 51, 52, 53, 54, 55, 56, 57 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:86.25-86.34"
+          }
+        },
+        "s0_awvalid": {
+          "hide_name": 0,
+          "bits": [ 58 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:87.25-87.35"
+          }
+        },
+        "s0_bready": {
+          "hide_name": 0,
+          "bits": [ 97 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:95.25-95.34"
+          }
+        },
+        "s0_bvalid": {
+          "hide_name": 0,
+          "bits": [ 96 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:94.25-94.34"
+          }
+        },
+        "s0_wdata": {
+          "hide_name": 0,
+          "bits": [ 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:89.25-89.33"
+          }
+        },
+        "s0_wstrb": {
+          "hide_name": 0,
+          "bits": [ 91, 92, 93, 94 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:90.25-90.33"
+          }
+        },
+        "s0_wvalid": {
+          "hide_name": 0,
+          "bits": [ 95 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:91.25-91.34"
+          }
+        },
+        "s1_awaddr": {
+          "hide_name": 0,
+          "bits": [ 98, 99, 100, 101, 102, 103, 104, 105 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:105.25-105.34"
+          }
+        },
+        "s1_awvalid": {
+          "hide_name": 0,
+          "bits": [ 106 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:106.25-106.35"
+          }
+        },
+        "s1_bready": {
+          "hide_name": 0,
+          "bits": [ 109 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:114.25-114.34"
+          }
+        },
+        "s1_bvalid": {
+          "hide_name": 0,
+          "bits": [ 108 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:113.25-113.34"
+          }
+        },
+        "s1_wdata": {
+          "hide_name": 0,
+          "bits": [ 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:108.25-108.33"
+          }
+        },
+        "s1_wstrb": {
+          "hide_name": 0,
+          "bits": [ 91, 92, 93, 94 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:109.25-109.33"
+          }
+        },
+        "s1_wvalid": {
+          "hide_name": 0,
+          "bits": [ 107 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:110.25-110.34"
+          }
+        },
+        "s2_awaddr": {
+          "hide_name": 0,
+          "bits": [ 110, 111, 112, 113, 114, 115, 116, 117 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:124.25-124.34"
+          }
+        },
+        "s2_awvalid": {
+          "hide_name": 0,
+          "bits": [ 118 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:125.25-125.35"
+          }
+        },
+        "s2_bready": {
+          "hide_name": 0,
+          "bits": [ 121 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:133.25-133.34"
+          }
+        },
+        "s2_bvalid": {
+          "hide_name": 0,
+          "bits": [ 120 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:132.25-132.34"
+          }
+        },
+        "s2_wdata": {
+          "hide_name": 0,
+          "bits": [ 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:127.25-127.33"
+          }
+        },
+        "s2_wstrb": {
+          "hide_name": 0,
+          "bits": [ 91, 92, 93, 94 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:128.25-128.33"
+          }
+        },
+        "s2_wvalid": {
+          "hide_name": 0,
+          "bits": [ 119 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:129.25-129.34"
+          }
+        },
+        "s3_awaddr": {
+          "hide_name": 0,
+          "bits": [ 122, 123, 124, 125, 126, 127, 128, 129 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:143.25-143.34"
+          }
+        },
+        "s3_awvalid": {
+          "hide_name": 0,
+          "bits": [ 130 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:144.25-144.35"
+          }
+        },
+        "s3_bready": {
+          "hide_name": 0,
+          "bits": [ 133 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:152.25-152.34"
+          }
+        },
+        "s3_bvalid": {
+          "hide_name": 0,
+          "bits": [ 132 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:151.25-151.34"
+          }
+        },
+        "s3_wdata": {
+          "hide_name": 0,
+          "bits": [ 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:146.25-146.33"
+          }
+        },
+        "s3_wstrb": {
+          "hide_name": 0,
+          "bits": [ 91, 92, 93, 94 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:147.25-147.33"
+          }
+        },
+        "s3_wvalid": {
+          "hide_name": 0,
+          "bits": [ 131 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:148.25-148.34"
+          }
+        },
+        "sel_s0_wr_resp": {
+          "hide_name": 0,
+          "bits": [ 137 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:301.6-301.20"
+          }
+        },
+        "sel_s1_wr_resp": {
+          "hide_name": 0,
+          "bits": [ 138 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:302.6-302.20"
+          }
+        },
+        "sel_s2_wr_resp": {
+          "hide_name": 0,
+          "bits": [ 139 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:303.6-303.20"
+          }
+        },
+        "sel_s3_wr_resp": {
+          "hide_name": 0,
+          "bits": [ 140 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:304.6-304.20"
+          }
+        },
+        "wr_busy": {
+          "hide_name": 0,
+          "bits": [ 145 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:180.12-180.19"
+          }
+        },
+        "wr_fwd": {
+          "hide_name": 0,
+          "bits": [ 158 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:272.6-272.12"
+          }
+        },
+        "wr_grant_m1": {
+          "hide_name": 0,
+          "bits": [ 151 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:181.12-181.23"
+          }
+        },
+        "wr_sel": {
+          "hide_name": 0,
+          "bits": [ 134, 135 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:182.12-182.18"
+          }
+        },
+        "wr_txn_done": {
+          "hide_name": 0,
+          "bits": [ 147 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:192.6-192.17"
+          }
+        },
+        "wr_unmapped": {
+          "hide_name": 0,
+          "bits": [ 162 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:183.12-183.23"
+          }
+        },
+        "wr_want_m0": {
+          "hide_name": 0,
+          "bits": [ 143 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:185.6-185.16"
+          }
+        },
+        "wr_want_m1": {
+          "hide_name": 0,
+          "bits": [ 144 ],
+          "attributes": {
+            "src": "soc_crossbar/rtl/soc_crossbar.v:186.6-186.16"
+          }
+        }
+      }
+    }
+  }
+}
